@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eine Überraschung für dich</title>
+    <style>
+        /* Das sorgt dafür, dass alles schön ordentlich in der Mitte des Bildschirms ist */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #fff5f5; /* Ein sanfter, heller Hintergrund */
+            text-align: center;
+        }
+        .box {
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            max-width: 90%;
+            width: 400px;
+        }
+        /* Style für die Klick-Buttons */
+        button {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: 0.2s;
+        }
+        button:hover {
+            background-color: #ff758f;
+        }
+        /* Versteckt die Abschnitte, bis sie angeklickt werden */
+        .hidden {
+            display: none;
+        }
+        h1 {
+            color: #ff4d6d;
+        }
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #4a4a4a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <!-- SCHRITT 1: Der Startbildschirm -->
+        <div id="schritt1">
+            <h1>Hi mein Schatz!</h1>
+            <p>Ich habe eine kleine Überraschung für dich vorbereitet.</p>
+            <button onclick="zeigeSchritt2()">Öffnen</button>
+        </div>
+
+        <!-- SCHRITT 2: Ich liebe dich -->
+        <div id="schritt2" class="hidden">
+            <h1>Ich liebe dich &#x2764;&#xFE0F;</h1>
+            <button onclick="zeigeSchritt3()">Weiter</button>
+        </div>
+
+        <!-- SCHRITT 3: Ihr persönlicher Text -->
+        <div id="schritt3" class="hidden">
+            <h1>Für dich...</h1>
+            <p>Luka, du bist das Beste, was mir passiert ist. Ich weiß nicht, wie ich dir jemals danken soll, für alles was du für mich tust.</p>
+            <p>Aber ich dachte mir, ich kann dir meine Wertschätzung zeigen, indem ich etwas versuche, wofür du dich interessierst: Programmieren. Und let me tell you, die Google KI war mein bester Freund. Checke ich es? Vermutlich nicht. Habe ich aber jetzt bei ungefähr jeder Programmierwebsite einen Account? Vermutlich schon. Aber du bist mir die Spam E-Mails wert <3.<p>
+            <p>Du hast echt keine Ahnung, was du mir bedeutest, und ich weiß, wir sind vor allem die letzten Monate durch ein großes Tief gegangen, aber ich bin so froh, dass wir das zusammen irgendwie geschafft haben. Auch wenn es teilweise echt finster aussah, hatte ich irgendwie trotzdem immer das Gefühl, dass wir das schaffen.</p>
+<p>Ich will versuchen, besser zu werden, damit wir weiter bestehen bleiben, weil ich mir niemand anderen an meiner Seite vorstellen kann als dich.<p>
+<p>Du bist der besonderste Mensch den ich kenne und ich will dich ehrlich nie verlieren.<p>
+<p>Ich liebe dich Luka<p>
+<p>GaLiGrü der neuste IT-Profi<p>
+            
+        </div>
+    </div>
+
+    <script>
+        // Diese kleinen Funktionen steuern, was wann angezeigt wird
+        function zeigeSchritt2() {
+            document.getElementById('schritt1').classList.add('hidden');
+            document.getElementById('schritt2').classList.remove('hidden');
+        }
+
+        function zeigeSchritt3() {
+            document.getElementById('schritt2').classList.add('hidden');
+            document.getElementById('schritt3').classList.remove('hidden');
+        }
+    </script>
+
+</body>
+</html>
